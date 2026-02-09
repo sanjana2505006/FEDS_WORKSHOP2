@@ -1,4 +1,4 @@
-# Jest + CI Workshop (Graded)
+# Jest + CI Workshop 
 
 ## Rules
 - Do NOT modify files inside `src/`
